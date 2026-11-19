@@ -24,7 +24,7 @@ in
             # "*.home.ashwalker.net"
           ];
           dnsProvider = "hetzner";
-          dnsPropagationCheck = true;
+          dnsAuthoritativePropagationCheck = true;
           enableDebugLogs = true;
           credentialFiles = {
             "HETZNER_API_TOKEN_FILE" = secrets.hetznerDnsApiKey.path;

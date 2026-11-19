@@ -49,10 +49,14 @@ in
     };
 
     services.qbittorrent = {
-      enable = !config.services.deluge.enable;
+      enable = true;
       webui = {
         hostName = "torrent.terra.ashwalker.net";
       };
+    };
+
+    services.deluge = {
+      enable = true;
     };
 
     systemd.services."update-dynamic-ip" = {

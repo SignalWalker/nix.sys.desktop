@@ -4,23 +4,23 @@
   lib,
   ...
 }:
-with builtins; let
-  std = pkgs.lib;
+let
+  qbit = config.services.qbittorrent;
   deluge = config.services.deluge;
-in {
-  options = with lib; {};
-  disabledModules = [];
-  
-  config = {
+in
+{
+  options = { };
+  disabledModules = [ ];
+  config = lib.mkIf deluge.enable {
     services.deluge = {
-      enable = false;
+      inherit (qbit) user group;
       # authFile = null; # todo
       declarative = false; # todo
       openFirewall = false;
       config = {
         download_location = "/elysium/torrent/downloads";
         daemon_port = 58846;
-        listen_ports = [18698];
+        listen_ports = [ 18699 ];
       };
       web = {
         enable = false; # todo
@@ -29,14 +29,14 @@ in {
       };
     };
 
-    terra.network.tunnel.users = lib.mkIf deluge.enable [
+    terra.network.tunnel.users = [
       deluge.user
     ];
 
-    networking.firewall = lib.mkIf deluge.enable {
+    networking.firewall = {
       allowedUDPPorts = deluge.config.listen_ports;
       allowedTCPPorts = deluge.config.listen_ports;
     };
   };
-  meta = {};
+  meta = { };
 }
