@@ -19,7 +19,6 @@ in
           "sway"
           "river"
           "hyprland"
-          "river"
         ];
         default = "hyprland";
       };

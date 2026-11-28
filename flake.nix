@@ -132,20 +132,6 @@
     #   inputs.nixpkgs.follows = "nixpkgs";
     # };
 
-    hyprland = {
-      url = "github:hyprwm/Hyprland";
-      # inputs.nixpkgs.follows = "nixpkgs"; # commented out for the cache
-    };
-    hyprqt6engine = {
-      url = "github:hyprwm/hyprqt6engine";
-      # inputs.nixpkgs.follows = "nixpkgs"; # commented out for the cache
-    };
-
-    pyprland = {
-      url = "github:hyprland-community/pyprland";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     "nix-auth" = {
       url = "github:numtide/nix-auth";
       inputs.nixpkgs.follows = "nixpkgs";

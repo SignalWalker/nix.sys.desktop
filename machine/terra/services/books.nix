@@ -12,7 +12,7 @@ in
 {
   config = {
     services.calibre-server = {
-      enable = true;
+      enable = false;
       package = pkgs.calibre.override {
         unrarSupport = true;
       };
@@ -31,7 +31,7 @@ in
     };
 
     services.calibre-web = {
-      enable = true; # FIX :: build failure 2026-04-28
+      enable = false; # FIX :: build failure 2026-04-28
       listen = {
         ip = "127.0.0.1";
         port = 40508;

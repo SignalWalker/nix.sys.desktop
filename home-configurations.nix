@@ -19,9 +19,6 @@ inputs: top: {
 
         # desktop.wayland.compositor.sway.enable = true;
 
-        # wayland.windowManager.hyprland.pyprland.package =
-        #   inputs.pyprland.packages.${pkgs.stdenv.hostPlatform.system}.pyprland;
-
         home.packages = [
           # (openmw-dev.overrideAttrs (
           #   final: prev: {

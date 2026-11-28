@@ -9,7 +9,7 @@
         enable = true;
         settings = {
           default = [
-            "kitty.desktop"
+            "Alacritty.desktop"
           ];
         };
       };
@@ -17,15 +17,6 @@
       portal = {
         enable = true;
         xdgOpenUsePortal = true;
-        extraPortals = [
-          pkgs.xdg-desktop-portal-termfilechooser
-        ];
-        config = {
-          common = {
-            # use termfilechooser instead of whatever else
-            "org.freedesktop.impl.portal.FileChooser" = [ "termfilechooser" ];
-          };
-        };
       };
       # portal - see nixos/system/display
     };
