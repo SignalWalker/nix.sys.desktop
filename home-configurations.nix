@@ -17,20 +17,6 @@ inputs: top: {
       ];
       config = {
 
-        # desktop.wayland.compositor.sway.enable = true;
-
-        home.packages = [
-          # (openmw-dev.overrideAttrs (
-          #   final: prev: {
-          #     src = inputs.openmw-src;
-          #   }
-          # ))
-          # openmw-validator
-          # plox
-          # umo # build failure 2025-05-24
-          # delta-plugin
-          # groundcoverify
-        ];
       };
     };
 }

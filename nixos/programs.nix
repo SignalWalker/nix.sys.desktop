@@ -10,8 +10,6 @@
   config = {
 
     environment.systemPackages = [
-      pkgs.fastfetch
-
       pkgs.wineWow64Packages.waylandFull
       pkgs.winetricks
 

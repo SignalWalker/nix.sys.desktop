@@ -6,7 +6,6 @@
 }:
 {
   imports = [
-    inputs.luciole.nixosModules.default
   ];
   config = {
     # programs.thunar = {
@@ -17,10 +16,6 @@
     #     thunar-media-tags-plugin
     #   ];
     # };
-
-    programs.luciole = {
-      enable = true;
-    };
 
     # mount, trash, etc.
     services.gvfs = {

@@ -18,8 +18,6 @@ in
     systemd.network.networks."eth".linkConfig.RequiredForOnline = "no";
     # systemd.network.wait-online.enable = false;
 
-    # environment.variables."EXTRA_SWAY_ARGS" = "-Dlegacy-wl-drm";
-
     signal.machines."terra" = {
       nix.build.sshKey = "/run/nix/remote-build.sign";
     };

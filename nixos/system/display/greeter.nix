@@ -10,6 +10,14 @@ in
 {
   config = {
 
+    # services.greetd = {
+    #   enable = true;
+    #   useTextGreeter = true;
+    #   settings = {
+
+    #   };
+    # };
+
     services.displayManager.noctalia-greeter = {
       enable = true;
       passwordlessSyncUsers = [ "ash" ];
