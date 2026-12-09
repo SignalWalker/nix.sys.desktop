@@ -28,6 +28,7 @@ in
     environment.systemPackages = lib.mkMerge [
       [
         pkgs.dnsmasq # libvirt networking
+        pkgs.phodav
       ]
       (lib.mkIf config.virtualisation.containers.enable [
         pkgs.dive # look into docker image layers
@@ -38,6 +39,8 @@ in
 
     users.extraGroups."docker".members = [ "ash" ];
     users.extraGroups."podman".members = [ "ash" ];
+    users.extraGroups."libvirtd".members = [ "ash" ];
+    users.extraGroups."kvm".members = [ "ash" ];
 
     virtualisation.containers = {
       containersConf.settings = {
@@ -67,7 +70,6 @@ in
       onBoot = "ignore";
       onShutdown = "shutdown";
     };
-    users.extraGroups."libvirtd".members = [ "ash" ];
   };
   meta = { };
 }
