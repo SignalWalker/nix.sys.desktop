@@ -45,11 +45,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797215824,
+        "lastModified": 1797216039,
         "narHash": "sha256-4+713+0su1VbxOjKz19GBrZvs4kob/aQQaAwYoXF4co=",
         "owner": "signalwalker",
         "repo": "cfg.neovim",
-        "rev": "c634c079268284c380c3130b336f1d6905879852",
+        "rev": "13961d81b7fc18798406c656a6435c02c7b46723",
         "type": "github"
       },
       "original": {
@@ -694,11 +694,11 @@
         "tokyonight": "tokyonight"
       },
       "locked": {
-        "lastModified": 1797215820,
+        "lastModified": 1797216037,
         "narHash": "sha256-9j9cgGv6ACqwh2+hkJbCY6Mz2tj9csZIGOCBJuUjhFQ=",
         "owner": "signalwalker",
         "repo": "nix.home.base",
-        "rev": "263decaa8788f48bbe8378e6aca56087cf0b707e",
+        "rev": "a9ff8f10d7febda7edbeabcb27442aa543ce1a07",
         "type": "github"
       },
       "original": {
@@ -732,11 +732,11 @@
         "uv2nix": "uv2nix"
       },
       "locked": {
-        "lastModified": 1797215858,
-        "narHash": "sha256-24y7Qd6oFSm1POjVnB2n2Kdxw6kWqhmTMLleK07lDJA=",
+        "lastModified": 1797216050,
+        "narHash": "sha256-LbYIqMfcbYOcOhYFl9PWn25ahRkwYYOmpqv7Hdj4bfM=",
         "owner": "signalwalker",
         "repo": "nix.home.desktop",
-        "rev": "cd40f0a4fb6b98ec690e9c525b1a722fbefe4a46",
+        "rev": "f49b9d6ac89df4b82f09d45d121972cb51825bc9",
         "type": "github"
       },
       "original": {
@@ -904,11 +904,11 @@
         "ai-robots-txt": "ai-robots-txt"
       },
       "locked": {
-        "lastModified": 1797215862,
+        "lastModified": 1797216053,
         "narHash": "sha256-s+XYPtR5rZM/9L3WdkDJOlv+tf9Y3f+O0n1Pc9Fcgws=",
         "owner": "SignalWalker",
         "repo": "nix.nginx.vhost-defaults",
-        "rev": "b0bbfd4d3a2f448a2386f32f1225bda69b8aca4a",
+        "rev": "2f8b96fc0975e93c965126e3156b19efcbb738a7",
         "type": "github"
       },
       "original": {
@@ -1433,11 +1433,11 @@
         "wireguard-networks": "wireguard-networks"
       },
       "locked": {
-        "lastModified": 1797215866,
-        "narHash": "sha256-pRsQaEh6vcsa5wiiPDiRP6Gly7YEK06BTbUEwSRUTj8=",
+        "lastModified": 1797216057,
+        "narHash": "sha256-nrnLajfco3YnwIKNScTLo3M98eMmejFrrBYjRtVqGbI=",
         "owner": "signalwalker",
         "repo": "nix.sys.base",
-        "rev": "8ce6541c9995d0b779ba4a4c4038c9fb8a67335e",
+        "rev": "96a0d662318550dfbd489df38dc56b7ad54bf41b",
         "type": "github"
       },
       "original": {
