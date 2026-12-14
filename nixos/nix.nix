@@ -6,7 +6,6 @@
 }:
 {
   imports = [
-    inputs.lix-module.nixosModules.default
     inputs.agenix.nixosModules.age
     inputs.nix-index-database.nixosModules.nix-index
   ];
@@ -23,6 +22,7 @@
     ];
 
     nix = {
+      package = pkgs.lixPackageSets.stable.lix;
       gc = {
         automatic = true;
         dates = "weekly";
@@ -48,6 +48,15 @@
 
         # inputs.thaw.overlays."package/thaw"
 
+        (final: prev: {
+          inherit (prev.lixPackageSets.stable)
+            nixpkgs-review
+            nix-direnv
+            nix-eval-jobs
+            nix-fast-build
+            colmena
+            ;
+        })
       ];
 
       config = {
