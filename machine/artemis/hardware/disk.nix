@@ -6,7 +6,7 @@
 }:
 {
   imports = [
-    inputs.sysBase.nixosModules.btrfsRoot
+    inputs.sysbase.nixosModules.btrfsRoot
   ];
   config = {
     system.btrfsRoot = {

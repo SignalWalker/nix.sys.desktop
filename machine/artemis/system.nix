@@ -5,6 +5,7 @@
   ...
 }:
 {
+  imports = lib.listFilePaths ./system;
   config = {
     environment.variables = {
       # LIBMOUNT_DEBUG = "all";

@@ -11,8 +11,6 @@
 
     inputs.disko.nixosModules.disko
 
-    inputs.impermanence.nixosModules.impermanence
-
     inputs.musnix.nixosModules.musnix
     inputs.auto-cpufreq.nixosModules.default
   ];

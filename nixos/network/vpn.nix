@@ -8,7 +8,6 @@
     };
 
     networking.wireguard.networks."wg-signal" = {
-      privateKeyFile = "/run/wireguard/wg-signal.sign";
       network.extraConfig = {
         networkConfig.MulticastDNS = "yes";
       };
@@ -40,9 +39,6 @@
     };
 
     systemd.tmpfiles.rules = [
-      "C /run/wireguard/wg-signal.sign - - - - /home/ash/.local/share/wireguard/wg-signal.sign"
-      "z /run/wireguard/wg-signal.sign 0400 systemd-network systemd-network"
-
       "C /run/wireguard/wg-airvpn.sign - - - - /home/ash/.local/share/wireguard/wg-airvpn.sign"
       "z /run/wireguard/wg-airvpn.sign 0400 systemd-network systemd-network"
       "C /run/wireguard/wg-airvpn.psk - - - - /home/ash/.local/share/wireguard/wg-airvpn.psk"

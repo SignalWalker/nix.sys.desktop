@@ -39,7 +39,6 @@
         })
         {
           environment = {
-            btrfs.rootSupport = true;
             defaultPersistMountpoint = subvols."/persist".mountpoint;
           };
 

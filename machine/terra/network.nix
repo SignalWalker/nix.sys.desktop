@@ -22,6 +22,17 @@
   config = {
     networking.wireless.iwd.enable = false;
 
+    security.nix-secrets.secrets = {
+      "terra/wireguard/wg-signal/signingKey" = {
+        generator = "wireguard";
+        owner = "systemd-network";
+        group = "systemd-network";
+      };
+    };
+    networking.wireguard.networks."wg-signal" = {
+      privateKeyFile = config.security.nix-secrets.secrets."terra/wireguard/wg-signal/signingKey".path;
+    };
+
     systemd.network.networks = {
       "10-eth" = {
         ipv6AcceptRAConfig = {
